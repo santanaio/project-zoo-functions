@@ -1,44 +1,46 @@
-# Projeto Zoo Functions
+<p align="center">
+  <img src="https://cdn.simpleicons.org/javascript/8B5CF6" width="96" alt="Zoo Functions">
+</p>
 
-Este projeto tem como objetivo desenvolver uma série de funções relacionadas a um zoológico. Cada função é responsável por resolver um desafio específico, utilizando conceitos de lógica de programação e manipulação de dados em JavaScript.
+<h1 align="center">Zoo Functions</h1>
 
-## Instalação
+<p align="center">
 
-1. Certifique-se de ter o Node.js instalado em seu computador.
-2. Clone este repositório
-3. Acesse o diretório do projeto: `cd project-zoo-functions`
-4. Instale as dependências do projeto: `npm install`
+![linguagem](https://img.shields.io/badge/linguagem-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![stack](https://img.shields.io/badge/stack-Jest-C21325?logo=jest&logoColor=white)
+![status](https://img.shields.io/badge/status-concluído-2EA44F)
+
+</p>
+
+> Funções que manipulam os dados de um zoológico com Higher Order Functions.
+
+> [!NOTE]
+> Projeto desenvolvido durante o curso de Desenvolvimento Web da [Trybe](https://www.betrybe.com/). Veja todos os projetos do curso em [trybe-learning](https://github.com/antonioclp/trybe-learning).
+
+## Requisitos
+
+- Node.js 16 (o `package.json` exige essa versão; use o [nvm](https://github.com/nvm-sh/nvm) com o `.nvmrc` do projeto)
+- npm
+
+## Como executar
+
+```bash
+git clone https://github.com/antonioclp/project-zoo-functions.git
+cd project-zoo-functions
+nvm install 16
+nvm use 16
+npm install
+```
 
 ## Testes
 
-O projeto utiliza o framework de testes Jest. Os testes estão localizados no diretório `test`.
-
-Para executar os testes, utilize o seguinte comando:
-
-```
+```bash
 npm test
-```
-
-Você também pode gerar um relatório de cobertura de código utilizando o comando:
-
-```
 npm run test:coverage
 ```
 
-## Configuração do ESLint
+## Autoria
 
-O projeto utiliza a configuração "trybe-fundamentals" do ESLint, que é uma configuração específica da Trybe para projetos fundamentos.
+Desenvolvido por **Antonio Santana**.
 
-## Estrutura do Projeto
-
-A estrutura de diretórios do projeto é a seguinte:
-
-```
-.
-├── src/                  # Arquivos JavaScript das funções
-├── test/                 # Arquivos de testes
-├── .eslintrc.json        # Configuração do ESLint
-├── index.js              # Arquivo principal
-├── package.json          # Dependências e scripts
-└── README.md             # Documentação do projeto
-```
+[LinkedIn](https://www.linkedin.com/in/antoniosgn/) · [GitHub](https://github.com/antonioclp)
